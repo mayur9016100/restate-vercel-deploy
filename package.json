@@ -1,0 +1,21 @@
+{
+  "name": "restate-vercel-template",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@restatedev/restate-sdk": "^1.9.1",
+    "@restatedev/restate-sdk-zod": "^1.9.1",
+    "next": "15.5.4",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "typescript": "^5"
+  }
+}
